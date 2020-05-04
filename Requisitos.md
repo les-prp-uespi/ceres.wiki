@@ -1,7 +1,7 @@
 ### Usuários:
 * Administrador
 * Comum
-### questionário
+### Questionário
 1. Usuário comum tem limite de reservas por dia ?
 2. Um usuário comum pode reservar material em mais de dois horário por turno ?
 3. Quais tipos de matérias (recursos) serão disponibilizados no sistema ?
